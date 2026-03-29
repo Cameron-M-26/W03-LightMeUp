@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">W03 Light Me Up</string>
+    <string name="icon_description">Interactive light icon</string>
+    <string name="background_description">Clipboard background</string>
+</resources>
